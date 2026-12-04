@@ -7,6 +7,8 @@
 \setmonofont{DejaVu Sans Mono}[Scale=0.87]
 \usepackage[english,russian]{babel}
 \usepackage{amsmath,unicode-math,graphicx,array,booktabs,tabularx,enumitem,caption,titlesec,fancyhdr,catchfile}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,babel}
 \CatchFileDef{\rowsA}{tables/a.tex}{\endlinechar=-1 }
 \CatchFileDef{\rowsB}{tables/b.tex}{\endlinechar=-1 }
 \usepackage[unicode,hidelinks]{hyperref}
@@ -33,6 +35,7 @@
 \raggedbottom
 \begin{document}
 \input{sections/title}
+\input{sections/introduction}
 \input{sections/abstract}
 \input{sections/theory}
 \input{sections/method}
