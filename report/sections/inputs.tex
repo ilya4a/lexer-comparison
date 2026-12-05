@@ -63,15 +63,6 @@
 длинный комментарий, и позиции идентификаторов меняются. Во всех
 четырёх файлах \(N=1\,179\,648\), \(K=131\,072\).
 
-\begin{center}
-\begin{minipage}{\linewidth}
-\centering
-\includegraphics[width=.94\linewidth]{figures/comments.pdf}
-\captionof{figure}{Медиана времени сканирования на байт для входов
-14--17 с пробелами и комментариями.}\label{fig:comments}
-\end{minipage}
-\end{center}
-
 \subsection*{Входы 18--20. Размер текста при постоянном составе}
 
 Строку \code{if x:=15 then return x end if} с переводом строки повторяли
@@ -102,16 +93,3 @@
 \code{stand.zip} с переводами строк CRLF. На пропуски приходится
 46,6\,\% байтов корпуса. Этот вход позволяет сравнить сканеры
 на тексте алгоритмов курса.
-
-\begin{center}
-\begin{minipage}{\linewidth}
-\centering
-\includegraphics[width=\linewidth]{figures/cost-profile.pdf}
-\captionof{figure}{Профиль стоимости сканирования на учебном корпусе (К)
-и восьми искусственных входах. На каждой панели показана медиана
-времени на байт для одного сканера. По горизонтали отложено \(N/K\)
-в логарифмической шкале. Цвет и форма точки обозначают семейство,
-номер соответствует таблице~\ref{tab:a}.}
-\label{fig:cost-profile}
-\end{minipage}
-\end{center}
